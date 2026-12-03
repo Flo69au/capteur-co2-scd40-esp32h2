@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "1337-0003-01080000-ota-file.zigbee",
-    "fileVersion": 17301504,
+    "fileName": "1337-0003-01090000-ota-file.zigbee",
+    "fileVersion": 17367040,
     "fileSize": 764190,
-    "url": "https://github.com/Flo69au/capteur-co2-scd40-esp32h2/releases/download/v1.8/1337-0003-01080000-ota-file.zigbee",
+    "url": "https://github.com/Flo69au/capteur-co2-scd40-esp32h2/releases/download/v1.9/1337-0003-01090000-ota-file.zigbee",
     "imageType": 3,
     "manufacturerCode": 4919,
     "modelId": "H2-SCD40-CO2",
-    "sha512": "8da78c114d13123128aa8d1de7710f4ac437a05af1f9b2b694c1e0153a874d769998c1a1fbf980447f182fb6e769beface42dabbdcef6a1ea220f3116169b285"
+    "sha512": "b1684d9ee73b59cf75c6b766ce5a88743efe6d03b660cb82b334128fd664236f04354bb623f9fe59a469b5abbc2cf05a0c9dbc6292b4d5d827b4fc06495ebc8e"
   }
 ]
