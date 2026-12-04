@@ -49,8 +49,8 @@ que le SCD40 répond en `0x62`.
 - Outils → Partition Scheme : `Zigbee ZCZR 4MB with spiffs`
 - Outils → Erase All Flash Before Sketch Upload : `Enabled` au premier flash, `Disabled` ensuite
 
-Calibrage (v1.9) : `TEMP_OFFSET_C 8.6` (8.7 en v1.8, puis +0,1 °C affiché le 03/12) et
-`HUM_OFFSET_PCT 1.2` (−4.6 en v1.8, puis +5,8 % le 03/12). Pour réajuster : laisser la carte 30 min dans son boîtier puis
+Calibrage (v1.8) : `TEMP_OFFSET_C 8.7` (8.6 depuis la v1.2, puis −0,1 °C affiché le 25/11) et
+`HUM_OFFSET_PCT -4.6` (−13.7 depuis la v1.5, puis +9,1 % le 25/11). Pour réajuster : laisser la carte 30 min dans son boîtier puis
 `nouvel_offset = T_capteur − T_référence + offset_installé`.
 
 ## Zigbee2MQTT
